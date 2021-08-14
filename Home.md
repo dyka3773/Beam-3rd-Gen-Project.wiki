@@ -12,5 +12,12 @@ In addition, a member of the team, Dimitris Komitis, was selected to take part i
 
 
 The main project of BEAM 3rd Gen is their participation in the REXUS-BEXUS program, an educational competition organized by ESA, DLR, SNSA, SSC, ZARM and EUROLAUNCH. During the course of the competition, student teams have to design, build, and execute an experiment using one of the two available platforms: REXUS, an unguided rocket, or BEXUS, a stratospheric balloon. Our experiment is called (experiment’s name). It will be executed in the REXUS rocket and will study the behavior of emulsions in microgravity.
+ 
+<br/>
+
+### (experiment's name)
+
+***
 
 
+BEAM 3rd Gen’s project, (experiment’s name), is the experiment that the team will execute in the REXUS-BEXUS competition. (experiment’s name) will study the behavior of emulsions in microgravity. A special device, that will produce the emulsion, will be designed, and manufactured by the team. Placed in the REXUS rocker, along with a system that will measure the degree in which the two phases of the emulsion are mixed, (experiment’s name) will deliver results regarding the stability of emulsions in microgravity. More about (experiment’s name) can be found here: [BEAM 3rd Gen/(experiment's name)](https://beamproject.gr/projects/beam-3rd-gen/).
