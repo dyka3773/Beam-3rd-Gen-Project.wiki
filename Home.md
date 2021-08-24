@@ -21,3 +21,23 @@ The main project of BEAM 3rd Gen is their participation in the REXUS-BEXUS progr
 
 
 BEAM 3rd Gen’s project, (experiment’s name), is the experiment that the team will execute in the REXUS-BEXUS competition. (experiment’s name) will study the behavior of emulsions in microgravity. A special device, that will produce the emulsion, will be designed, and manufactured by the team. Placed in the REXUS rocker, along with a system that will measure the degree in which the two phases of the emulsion are mixed, (experiment’s name) will deliver results regarding the stability of emulsions in microgravity. More about (experiment’s name) can be found here: [BEAM 3rd Gen/(experiment's name)](https://beamproject.gr/projects/beam-3rd-gen/).
+
+### About us
+***
+BEAM (Beyond Earth Aristotle Missions) is a team formed in Thessaloniki regarding space missions.
+
+Our subteam was formed in August 2020 and consists of seven undergraduate students, aiming to participate in a number of educational space-related programs:
+⋅⋅*Maria Doli -Department of Physics, AUTh.
+⋅⋅*Konstantina Noula -Department of Physics, AUTh.
+⋅⋅*Dimitrios Komitis -Department of Physics, AUTh.
+⋅⋅*Eirini Rodiou -Department of Physics, AUTh.
+⋅⋅*Panagiotis Margaritis -Department of Mechanical Engineering, AUTh.
+⋅⋅*Hercules Konsoulas -Department of Informatics and Electronics Engineering, IHU.
+⋅⋅*Chrysa Episkopou -Department of Electrical and Computer Engineering, AUTh.
+
+### Contact us 
+***
+Email:
+Instagram:
+Facebook:
+
