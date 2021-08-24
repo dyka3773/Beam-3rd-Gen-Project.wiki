@@ -28,13 +28,13 @@ BEAM (Beyond Earth Aristotle Missions) is a team formed in Thessaloniki regardin
 
 
 Our subteam was formed in August 2020 and consists of seven undergraduate students, aiming to participate in a number of educational space-related programs:
-*Maria Doli -Department of Physics, AUTh.
-*Konstantina Noula -Department of Physics, AUTh.
-*Dimitrios Komitis -Department of Physics, AUTh.
-*Eirini Rodiou -Department of Physics, AUTh.
-*Panagiotis Margaritis -Department of Mechanical Engineering, AUTh.
-*Hercules Konsoulas -Department of Informatics and Electronics Engineering, IHU.
-*Chrysa Episkopou -Department of Electrical and Computer Engineering, AUTh.
+* Maria Doli -Department of Physics, AUTh.
+* Konstantina Noula -Department of Physics, AUTh.
+* Dimitrios Komitis -Department of Physics, AUTh.
+* Eirini Rodiou -Department of Physics, AUTh.
+* Panagiotis Margaritis -Department of Mechanical Engineering, AUTh.
+* Hercules Konsoulas -Department of Informatics and Electronics Engineering, IHU.
+* Chrysa Episkopou -Department of Electrical and Computer Engineering, AUTh.
 
 ### Contact us 
 ***
