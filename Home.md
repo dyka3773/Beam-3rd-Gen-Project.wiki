@@ -26,6 +26,7 @@ BEAM 3rd Gen’s project, (experiment’s name), is the experiment that the team
 ***
 BEAM (Beyond Earth Aristotle Missions) is a team formed in Thessaloniki regarding space missions.
 
+
 Our subteam was formed in August 2020 and consists of seven undergraduate students, aiming to participate in a number of educational space-related programs:
 ⋅⋅*Maria Doli -Department of Physics, AUTh.
 ⋅⋅*Konstantina Noula -Department of Physics, AUTh.
@@ -38,6 +39,10 @@ Our subteam was formed in August 2020 and consists of seven undergraduate studen
 ### Contact us 
 ***
 Email:
+
+
 Instagram:
+
+
 Facebook:
 
