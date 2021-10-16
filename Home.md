@@ -11,16 +11,16 @@ The team has taken part in the Nasa’s Space Apps Challenge 2020 Hackathon, for
 In addition, a member of the team, Dimitris Komitis, was selected to take part in NewSpace Pioneers 2020, an educational internship program, organized by Greek NewSpace Society. During the program, both under- and postgraduate students form teams and conduct short research in space-related topics. At the end of the program, the teams must present a paper regarding the topic in which they worked on. Dimitris’ team was assigned with the topic: “Space Internet: A review of the technological solutions and challenges”. More about their work can be found here: [BEAM 3rd Gen/NewSpace Pioneers](https://beamproject.gr/projects/beam-3rd-gen/).
 
 
-The main project of BEAM 3rd Gen is their participation in the REXUS-BEXUS program, an educational competition organized by ESA, DLR, SNSA, SSC, ZARM and EUROLAUNCH. During the course of the competition, student teams have to design, build, and execute an experiment using one of the two available platforms: REXUS, an unguided rocket, or BEXUS, a stratospheric balloon. Our experiment is called (experiment’s name). It will be executed in the REXUS rocket and will study the behavior of emulsions in microgravity.
+The main project of BEAM 3rd Gen is their participation in the REXUS-BEXUS program, an educational competition organized by ESA, DLR, SNSA, SSC, ZARM and EUROLAUNCH. During the course of the competition, student teams have to design, build, and execute an experiment using one of the two available platforms: REXUS, an unguided rocket, or BEXUS, a stratospheric balloon. Our experiment is called DROPSTAR. It will be executed in the REXUS rocket and will study oil droplet coalescence events that take place in an emulsion, in micorgravity conditions.
  
 <br/>
 
-### (experiment's name)
+### DROPSTAR
 
 ***
 
 
-BEAM 3rd Gen’s project, (experiment’s name), is the experiment that the team will execute in the REXUS-BEXUS competition. (experiment’s name) will study the behavior of emulsions in microgravity. A special device, that will produce the emulsion, will be designed, and manufactured by the team. Placed in the REXUS rocker, along with a system that will measure the degree in which the two phases of the emulsion are mixed, (experiment’s name) will deliver results regarding the stability of emulsions in microgravity. More about (experiment’s name) can be found here: [BEAM 3rd Gen/(experiment's name)](https://beamproject.gr/projects/beam-3rd-gen/).
+BEAM 3rd Gen’s project, DROPSTAR, is the experiment that the team will execute in the REXUS-BEXUS competition. DROPSTAR will study oil droplet coalescence events that take place in an emulsion, in microgravity conditions. A special device, that will produce the emulsion, will be designed, and manufactured by the team. Placed in the REXUS rocker, along with a system that will measure the degree in which the two phases of the emulsion are mixed, DROPSTAR will deliver results regarding the causes and effects of oil droplet coalescence, and these events affect the stability of emulsions in microgravity. More about DROPSTAR can be found here: [BEAM 3rd Gen/DROPSTAR](https://beamproject.gr/projects/beam-3rd-gen/).
 
 ### About us
 ***
@@ -38,7 +38,7 @@ Our subteam was formed in August 2020 and consists of seven undergraduate studen
 
 ### Contact us 
 ***
-Email:
+Email: BEAM3rdGen@gmail.com
 
 
 Instagram:
