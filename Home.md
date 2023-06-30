@@ -32,7 +32,6 @@ Our subteam was formed in August 2020 and consists of seven undergraduate studen
 * Konstantina Noula -Department of Physics, AUTh.
 * Dimitrios Komitis -Department of Physics, AUTh.
 * Eirini Rodiou -Department of Physics, AUTh.
-* Panagiotis Margaritis -Department of Mechanical Engineering, AUTh.
 * Hercules Konsoulas -Department of Informatics and Electronics Engineering, IHU.
 * Chrysa Episkopou -Department of Electrical and Computer Engineering, AUTh.
 
