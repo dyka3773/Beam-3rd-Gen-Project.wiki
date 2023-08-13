@@ -21,28 +21,28 @@ Placed in the REXUS rocket, along with a system that will measure the degree in 
 
 ## About Us
 
-Our subteam was formed in August 2020 and consists of 14 members, aiming to participate in a number of educational space-related programs:
-* Maria Doli -Dpt. of Physics, AUTh.
+Our subteam was formed in August 2020 and consists of 10 members, aiming to participate in a number of educational space-related programs:
 * Konstantina Noula -Dpt. of Physics, AUTh.
 * Dimitrios Komitis -Dpt. of Physics, AUTh.
 * Eirini Rodiou -Dpt. of Physics, AUTh.
 * Hercules Konsoulas -Dpt. of Informatics and Electronics Engineering, IHU.
 * Chrysa Episkopou -Dpt. of Electrical and Computer Engineering, AUTh.
-* Elli Moraitou -Dpt. of Mechanical Engineering, AUTh.
-* Alexandros Korkos -Dpt. of Computer Science, AUTh.
 * Tasos Mouratoglou -Dpt. of Business Administration, Metropolitan College.
 * Ilias Myserlis -Dpt. of Electrical and Computer Engineering, UoT.
 * Alexis Pakas -Dpt. of Electrical and Computer Engineering, AUTh.
-* Vasiliki Papatheodorou -Dpt. of Chemical Engineering, AUTh.
 * Theodoris Tsoukalelis -Dpt. of Chemical Engineering, AUTh.
 * Katerina Zachari -Environmental Engineering (MSc), Sustainable Development (MSc), Economic Science (BSc)
 
 We would also like to thank former members of our team, who have contributed to our project:
+* Elli Moraitou (Subteam of Mechanics)
 * Georgia Dimopoulou (Subteam of Mechanics)
 * Apostolos Lioumpas (Subteam of Mechanics)
 * Dimitris Manolis (Subteam of Electronics)
 * Panagiotis Margaritis (Subteam of Mechanics)
 * Giorgos Mitroglou (Subteam of Marketing & Outreach)
+* Vasiliki Papatheodorou (Subteam of Mechanics)
+* Maria Doli (Subteam of Software, Marketing & Outreach and Science)
+* Alexandros Korkos (Subteam of Software)
 
 ## Contact us 
 
