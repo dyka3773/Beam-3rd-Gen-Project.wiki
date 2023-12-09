@@ -1,7 +1,7 @@
 # BEAM 3rd Gen
 
 We are BEAM 3rd Gen, a student team based in Thessaloniki, established in August 2020. 
-Our team consists of 14 members, most of us students, from various study fields, with an interest in space and space missions.
+Our team consists of 8 members, most of us students, from various study fields, with an interest in space and space missions.
 Our goal is to participate in a number of educational space-related programs, in order to expand our knowledge and gather experience.
 
 
@@ -21,16 +21,14 @@ Placed in the REXUS rocket, along with a system that will measure the degree in 
 
 ## About Us
 
-Our subteam was formed in August 2020 and consists of 10 members, aiming to participate in a number of educational space-related programs:
+Our subteam was formed in August 2020 and consists of 8 members, aiming to participate in a number of educational space-related programs:
 * Konstantina Noula -Dpt. of Physics, AUTh.
 * Dimitrios Komitis -Dpt. of Physics, AUTh.
 * Eirini Rodiou -Dpt. of Physics, AUTh.
 * Hercules Konsoulas -Dpt. of Informatics and Electronics Engineering, IHU.
 * Chrysa Episkopou -Dpt. of Electrical and Computer Engineering, AUTh.
-* Tasos Mouratoglou -Dpt. of Business Administration, Metropolitan College.
 * Ilias Myserlis -Dpt. of Electrical and Computer Engineering, UoT.
 * Alexis Pakas -Dpt. of Electrical and Computer Engineering, AUTh.
-* Theodoris Tsoukalelis -Dpt. of Chemical Engineering, AUTh.
 * Katerina Zachari -Environmental Engineering (MSc), Sustainable Development (MSc), Economic Science (BSc)
 
 We would also like to thank former members of our team, who have contributed to our project:
@@ -43,6 +41,8 @@ We would also like to thank former members of our team, who have contributed to 
 * Vasiliki Papatheodorou (Subteam of Mechanics)
 * Maria Doli (Subteam of Software, Marketing & Outreach and Science)
 * Alexandros Korkos (Subteam of Software)
+* Tasos Mouratoglou (Subteam of Marketing & Outreach)
+* Theodoris Tsoukalelis (Subteam of Mechanics)
 
 ## Contact us 
 
